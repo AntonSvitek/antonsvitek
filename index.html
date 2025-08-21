@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Гороскоп - Футуристичный Гороскоп IT Профессий</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <div class="clouds"></div>
+    
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>IT Гороскоп</span>
+            </div>
+            <div class="subtitle">Футуристичный Гороскоп IT Профессий</div>
+        </header>
+
+        <main class="main-content">
+            <div class="birthday-selector" id="birthdaySelector">
+                <div class="selector-container">
+                    <h2 class="glow-text">Выберите дату рождения</h2>
+                    <div class="date-input-wrapper">
+                        <input type="date" id="birthdayInput" class="date-input">
+                        <div class="input-glow"></div>
+                    </div>
+                    <button id="generateBtn" class="generate-btn">
+                        <span class="btn-text">Генерировать Гороскоп</span>
+                        <div class="btn-glow"></div>
+                        <div class="btn-particles"></div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="horoscope-result" id="horoscopeResult" style="display: none;">
+                <div class="result-container">
+                    <div class="zodiac-sign">
+                        <div class="sign-icon" id="signIcon"></div>
+                        <h3 class="sign-name" id="signName"></h3>
+                    </div>
+                    
+                    <div class="profession-card">
+                        <div class="card-header">
+                            <h2 class="profession-title" id="professionTitle"></h2>
+                            <div class="profession-icon" id="professionIcon"></div>
+                        </div>
+                        
+                        <div class="profession-description" id="professionDescription"></div>
+                        
+                        <div class="skills-section">
+                            <h4>Ваши сильные стороны:</h4>
+                            <div class="skills-list" id="skillsList"></div>
+                        </div>
+                        
+                        <div class="compatibility-section">
+                            <h4>Совместимость с технологиями:</h4>
+                            <div class="compatibility-grid" id="compatibilityGrid"></div>
+                        </div>
+                        
+                        <div class="lucky-tech">
+                            <h4>Счастливая технология дня:</h4>
+                            <div class="lucky-tech-item" id="luckyTech"></div>
+                        </div>
+                    </div>
+                    
+                    <button id="newHoroscopeBtn" class="new-horoscope-btn">
+                        <span>Новый Гороскоп</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>Создано с <i class="fas fa-heart"></i> для IT сообщества</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="particles-container" id="particlesContainer"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
